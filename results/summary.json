@@ -1,0 +1,10 @@
+{
+ "answer_level": {
+  "Key-fact recall": 0.725,
+  "Abstention acc (OOS)": 1.0,
+  "False abstain rate": 0.025
+ },
+ "n_answerable": 40,
+ "n_oos": 5,
+ "n_chunks": 721
+}

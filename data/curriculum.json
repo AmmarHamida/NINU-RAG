@@ -1,0 +1,993 @@
+{
+ "program": "هندسة الذكاء الاصطناعي (AIE)",
+ "semesters_note": "الصف الأول في كل مستوى = الفصل الأول (خريف)، الثاني = الفصل الثاني (ربيع) – افتراض",
+ "unsure_edges": [
+  [
+   "Artificial Intelligence",
+   "Robotics Design"
+  ],
+  [
+   "Machine Learning",
+   "Data Mining"
+  ],
+  [
+   "Knowledge-Based Systems",
+   "Computer Vision"
+  ],
+  [
+   "Analytical Geometry & calculus 1",
+   "Optimization Techniques"
+  ]
+ ],
+ "courses": [
+  {
+   "id": "Engineering Drawing",
+   "name": "Engineering Drawing",
+   "ar": "الرسم الهندسي",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 118
+  },
+  {
+   "id": "Structure Programming",
+   "name": "Structure Programming",
+   "ar": "البرمجة الهيكلية",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 175
+  },
+  {
+   "id": "Physics 1",
+   "name": "Physics 1",
+   "ar": "فيزياء 1",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 231
+  },
+  {
+   "id": "Mathematics 1",
+   "name": "Mathematics 1",
+   "ar": "رياضيات 1",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 290
+  },
+  {
+   "id": "Mechanics",
+   "name": "Mechanics",
+   "ar": "ميكانيكا",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 349
+  },
+  {
+   "id": "Engineering History",
+   "name": "Engineering History",
+   "ar": "تاريخ الهندسة",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 1,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 407
+  },
+  {
+   "id": "Object Oriented Programming",
+   "name": "Object Oriented Programming",
+   "ar": "البرمجة الشيئية",
+   "aliases": [
+    "OOP"
+   ],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [
+    "Structure Programming"
+   ],
+   "x": 117
+  },
+  {
+   "id": "Principles of Manufacturing Engineering",
+   "name": "Principles of Manufacturing Engineering",
+   "ar": "مبادئ هندسة التصنيع",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 174
+  },
+  {
+   "id": "Engineering Chemistry",
+   "name": "Engineering Chemistry",
+   "ar": "كيمياء هندسية",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 229
+  },
+  {
+   "id": "Physics 2",
+   "name": "Physics 2",
+   "ar": "فيزياء 2",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 290
+  },
+  {
+   "id": "Analytical Geometry & calculus 1",
+   "name": "Analytical Geometry & calculus 1",
+   "ar": "هندسة تحليلية وتفاضل وتكامل",
+   "aliases": [
+    "كالكيولس",
+    "كالكولس"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 350
+  },
+  {
+   "id": "Probability & statistics",
+   "name": "Probability & statistics",
+   "ar": "احتمالات وإحصاء",
+   "aliases": [
+    "الاحتمالات"
+   ],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 409
+  },
+  {
+   "id": "English Language",
+   "name": "English Language",
+   "ar": "لغة انجليزية",
+   "aliases": [
+    "اللغة الإنجليزية"
+   ],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 0,
+   "semester": 2,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 471
+  },
+  {
+   "id": "Data Structure",
+   "name": "Data Structure",
+   "ar": "هياكل البيانات",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Object Oriented Programming"
+   ],
+   "x": 117
+  },
+  {
+   "id": "Measurements & Instruments",
+   "name": "Measurements & Instruments",
+   "ar": "القياسات والأجهزة",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 175
+  },
+  {
+   "id": "Logic Design",
+   "name": "Logic Design",
+   "ar": "التصميم المنطقي",
+   "aliases": [
+    "لوجيك"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 230
+  },
+  {
+   "id": "Artificial Intelligence",
+   "name": "Artificial Intelligence",
+   "ar": "الذكاء الاصطناعي",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 290
+  },
+  {
+   "id": "Differential Equations & Numerical Analysis",
+   "name": "Differential Equations & Numerical Analysis",
+   "ar": "معادلات تفاضلية",
+   "aliases": [
+    "تحليل عددي"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 344
+  },
+  {
+   "id": "Scientific Thinking",
+   "name": "Scientific Thinking",
+   "ar": "التفكير العلمي",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 1,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 409
+  },
+  {
+   "id": "Electronic circuits",
+   "name": "Electronic circuits",
+   "ar": "الدوائر الإلكترونية",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Physics 1"
+   ],
+   "x": 117
+  },
+  {
+   "id": "Design & Analysis of algorithm",
+   "name": "Design & Analysis of algorithm",
+   "ar": "تصميم وتحليل الخوارزميات",
+   "aliases": [
+    "الخوارزميات"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Data Structure"
+   ],
+   "x": 176
+  },
+  {
+   "id": "Computer architecture & Organization",
+   "name": "Computer architecture & Organization",
+   "ar": "معمارية الحاسب",
+   "aliases": [
+    "تنظيم الحاسب"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Logic Design"
+   ],
+   "x": 231
+  },
+  {
+   "id": "Machine Learning",
+   "name": "Machine Learning",
+   "ar": "تعلم الالة",
+   "aliases": [
+    "ماشين ليرنج"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Artificial Intelligence"
+   ],
+   "x": 288
+  },
+  {
+   "id": "Discrete Mathematics",
+   "name": "Discrete Mathematics",
+   "ar": "الرياضيات المتقطعة",
+   "aliases": [
+    "ديسكريت"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 348
+  },
+  {
+   "id": "Engineering Laws & Ethics",
+   "name": "Engineering Laws & Ethics",
+   "ar": "قوانين وأخلاقيات الهندسة",
+   "aliases": [
+    "اخلاقيات"
+   ],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 1,
+   "semester": 2,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 410
+  },
+  {
+   "id": "Operating Systems",
+   "name": "Operating Systems",
+   "ar": "نظم التشغيل",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 119
+  },
+  {
+   "id": "Computer Networks",
+   "name": "Computer Networks",
+   "ar": "شبكات الحاسب",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 177
+  },
+  {
+   "id": "Neural Networks",
+   "name": "Neural Networks",
+   "ar": "الشبكات العصبية",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Machine Learning"
+   ],
+   "x": 232
+  },
+  {
+   "id": "Natural language processing",
+   "name": "Natural language processing",
+   "ar": "معالجة اللغات الطبيعية",
+   "aliases": [
+    "NLP"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Data Structure"
+   ],
+   "x": 291
+  },
+  {
+   "id": "Image Processing",
+   "name": "Image Processing",
+   "ar": "معالجة الصور",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 351
+  },
+  {
+   "id": "Elective University (1) – L2S1",
+   "name": "Elective University (1)",
+   "ar": "مقرر اختياري جامعة (1)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 1,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 411
+  },
+  {
+   "id": "Database Systems",
+   "name": "Database Systems",
+   "ar": "قواعد البيانات",
+   "aliases": [
+    "داتا بيز"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 119
+  },
+  {
+   "id": "Embedded Systems",
+   "name": "Embedded Systems",
+   "ar": "النظم المدمجة",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [
+    "Computer architecture & Organization"
+   ],
+   "x": 177
+  },
+  {
+   "id": "Digital Signal Processing",
+   "name": "Digital Signal Processing",
+   "ar": "معالجة الاشارات الرقمية",
+   "aliases": [
+    "DSP"
+   ],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 2,
+   "category": "core",
+   "category_ar": "مقررات أساسية (حاسب / ذكاء اصطناعي)",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 232
+  },
+  {
+   "id": "Knowledge-Based Systems",
+   "name": "Knowledge-Based Systems",
+   "ar": "النظم المعتمدة على المعرفة",
+   "aliases": [
+    "KBS"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Image Processing",
+    "Artificial Intelligence"
+   ],
+   "x": 286
+  },
+  {
+   "id": "Optimization Techniques",
+   "name": "Optimization Techniques",
+   "ar": "تقنيات التحسين",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 2,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Analytical Geometry & calculus 1"
+   ],
+   "x": 350
+  },
+  {
+   "id": "Elective University (2) – L2S2",
+   "name": "Elective University (2)",
+   "ar": "مقرر اختياري جامعة (2)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": true,
+   "level": 2,
+   "semester": 2,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 411
+  },
+  {
+   "id": "Computer Vision",
+   "name": "Computer Vision",
+   "ar": "رؤية الحاسب",
+   "aliases": [
+    "كمبيوتر فيجن"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Knowledge-Based Systems"
+   ],
+   "x": 119
+  },
+  {
+   "id": "AI-Based Programming",
+   "name": "AI-Based Programming",
+   "ar": "البرمجة للذكاء الاصطناعي",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Knowledge-Based Systems"
+   ],
+   "x": 177
+  },
+  {
+   "id": "Advanced Machine learning",
+   "name": "Advanced Machine learning",
+   "ar": "تعلم الالة المتقدم",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Machine Learning"
+   ],
+   "x": 230
+  },
+  {
+   "id": "Elective Course (2) – L3S1",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 292
+  },
+  {
+   "id": "Elective Course (1) – L3S1",
+   "name": "Elective Course (1)",
+   "ar": "مقرر اختياري (1)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "elective1",
+   "category_ar": "مقرر اختياري (1)",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 351
+  },
+  {
+   "id": "Faculty Requirement (1) – L3S1",
+   "name": "Faculty Requirement (1)",
+   "ar": "متطلب كلية (1)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 412
+  },
+  {
+   "id": "Data Mining",
+   "name": "Data Mining",
+   "ar": "التنقيب في البيانات",
+   "aliases": [
+    "داتا ماينينج"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Machine Learning"
+   ],
+   "x": 119
+  },
+  {
+   "id": "Deep Learning",
+   "name": "Deep Learning",
+   "ar": "التعلم العميق",
+   "aliases": [
+    "ديب ليرنج"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "AI-Based Programming"
+   ],
+   "x": 178
+  },
+  {
+   "id": "Robotics Design",
+   "name": "Robotics Design",
+   "ar": "تصميم الروبوتات",
+   "aliases": [
+    "الروبوتات"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": false,
+   "prerequisites": [
+    "Artificial Intelligence"
+   ],
+   "x": 233
+  },
+  {
+   "id": "Faculty Requirement (2) – L3S2",
+   "name": "Faculty Requirement (2)",
+   "ar": "متطلب كلية (2)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 290
+  },
+  {
+   "id": "Elective Course (1) – L3S2",
+   "name": "Elective Course (1)",
+   "ar": "مقرر اختياري (1)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "elective1",
+   "category_ar": "مقرر اختياري (1)",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 350
+  },
+  {
+   "id": "Elective University (3) – L3S2",
+   "name": "Elective University (3)",
+   "ar": "مقرر اختياري جامعة (3)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 3,
+   "semester": 2,
+   "category": "university",
+   "category_ar": "متطلبات جامعة",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 412
+  },
+  {
+   "id": "Elective Course (2) – L4S1",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 121
+  },
+  {
+   "id": "Elective Course (2) – L4S1 #2",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 179
+  },
+  {
+   "id": "Elective Course (2) – L4S1 #3",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 234
+  },
+  {
+   "id": "Faculty Requirement (2) – L4S1",
+   "name": "Faculty Requirement (2)",
+   "ar": "متطلب كلية (2)",
+   "aliases": [],
+   "hours": 2,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "faculty",
+   "category_ar": "متطلبات كلية / علوم أساسية",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 293
+  },
+  {
+   "id": "Intelligent Recommender Systems",
+   "name": "Intelligent Recommender Systems",
+   "ar": "نظم التوصية الذكية",
+   "aliases": [
+    "نظم التوصية"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "advanced",
+   "category_ar": "مقررات تخصص متقدمة",
+   "placeholder": false,
+   "prerequisites": [
+    "Data Mining"
+   ],
+   "x": 353
+  },
+  {
+   "id": "Graduation Project (1)",
+   "name": "Graduation Project (1)",
+   "ar": "مشروع التخرج 1",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 1,
+   "category": "project",
+   "category_ar": "مشروع التخرج",
+   "placeholder": false,
+   "prerequisites": [],
+   "x": 414
+  },
+  {
+   "id": "Elective Course (2) – L4S2",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 121
+  },
+  {
+   "id": "Elective Course (2) – L4S2 #2",
+   "name": "Elective Course (2)",
+   "ar": "مقرر اختياري (2)",
+   "aliases": [],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 2,
+   "category": "specialization",
+   "category_ar": "مقررات تخصص",
+   "placeholder": true,
+   "prerequisites": [],
+   "x": 179
+  },
+  {
+   "id": "Intelligent Decision Support Systems",
+   "name": "Intelligent Decision Support Systems",
+   "ar": "نظم دعم القرار الذكية",
+   "aliases": [
+    "نظم دعم القرار"
+   ],
+   "hours": 3,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 2,
+   "category": "advanced",
+   "category_ar": "مقررات تخصص متقدمة",
+   "placeholder": false,
+   "prerequisites": [
+    "Data Mining"
+   ],
+   "x": 230
+  },
+  {
+   "id": "Graduation Project (2)",
+   "name": "Graduation Project (2)",
+   "ar": "مشروع التخرج 2",
+   "aliases": [],
+   "hours": 4,
+   "hours_assumed": false,
+   "level": 4,
+   "semester": 2,
+   "category": "project",
+   "category_ar": "مشروع التخرج",
+   "placeholder": false,
+   "prerequisites": [
+    "Graduation Project (1)"
+   ],
+   "x": 292
+  }
+ ]
+}

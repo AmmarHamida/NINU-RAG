@@ -1,0 +1,4 @@
+Extraction,#chunks,Hit@1,Hit@3,Hit@5,MRR
+E0a naive PDF text (no repair),695,0.675,0.8,0.875,0.7466666666666666
+E0b + lam-alef ligature repair,684,0.675,0.8,0.9,0.7516666666666667
+E0c + noise/word/font-error repair (full),721,0.75,0.925,0.95,0.8229166666666667

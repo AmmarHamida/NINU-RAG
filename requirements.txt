@@ -1,0 +1,10 @@
+streamlit>=1.50
+pymupdf>=1.24
+scikit-learn>=1.4
+numpy>=1.26
+pandas>=2.1
+nltk>=3.8
+matplotlib>=3.8
+# LLM layer (plain HTTP, any provider)
+requests>=2.31
+sentence-transformers>=3.0

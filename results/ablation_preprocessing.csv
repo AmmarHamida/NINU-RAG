@@ -1,0 +1,8 @@
+Pipeline,Hit@1,Hit@3,Hit@5,MRR
+A0 tokenization only,0.425,0.625,0.75,0.5466666666666666
+A1 + normalization,0.475,0.625,0.7,0.5579166666666666
+A2 + stop-words,0.525,0.675,0.75,0.6079166666666667
+A3 + light stemming,0.475,0.65,0.85,0.6016666666666666
+A4 + ISRI stemming,0.6,0.75,0.9,0.7033333333333333
+A5 + light stem + query expansion,0.5,0.65,0.825,0.6079166666666665
+A6 + ISRI stem + query expansion,0.6,0.75,0.9,0.7033333333333333
